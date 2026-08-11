@@ -1,0 +1,10 @@
+com\campushire\CampusHireApplication.class
+com\campushire\security\JwtService.class
+com\campushire\model\entity\User.class
+com\campushire\controller\AuthController.class
+com\campushire\repository\UserRepository.class
+com\campushire\security\JwtAuthenticationFilter.class
+com\campushire\service\UserService.class
+com\campushire\dto\RegisterRequest.class
+com\campushire\controller\TestController.class
+com\campushire\security\SecurityConfig.class

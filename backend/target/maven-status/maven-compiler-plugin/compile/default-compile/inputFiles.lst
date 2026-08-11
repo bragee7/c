@@ -1,0 +1,10 @@
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\CampusHireApplication.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\controller\AuthController.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\controller\TestController.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\dto\RegisterRequest.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\model\entity\User.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\repository\UserRepository.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\security\JwtAuthenticationFilter.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\security\JwtService.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\security\SecurityConfig.java
+C:\Users\Admin\Documents\projrcts\cap\backend\src\main\java\com\campushire\service\UserService.java
